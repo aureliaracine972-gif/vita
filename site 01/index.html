@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VITA – Ta dose de soleil, en bouteille</title>
+<meta name="description" content="VITA, jus de fruits pressés à froid : 100 % fruits, 0 sucre ajouté. Réserve ta commande.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== Définitions SVG réutilisables ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="bottle" viewBox="0 0 120 310">
+      <ellipse cx="60" cy="298" rx="40" ry="8" fill="#1A1A14" opacity=".22"/>
+      <rect x="40" y="4" width="40" height="24" rx="7" fill="#1A1A14"/>
+      <path d="M45 28h30v34c0 14 24 22 24 50v172c0 12-10 22-22 22H43c-12 0-22-10-22-22V112c0-28 24-36 24-50z" fill="var(--j)" stroke="#1A1A14" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="24" y="150" width="72" height="92" rx="16" fill="#FFF8E6" stroke="#1A1A14" stroke-width="3"/>
+      <text x="60" y="196" text-anchor="middle" font-family="Bricolage Grotesque,Arial Black,sans-serif" font-weight="800" font-size="25" fill="#1A1A14">VITA</text>
+      <circle cx="60" cy="216" r="6" fill="var(--j)" stroke="#1A1A14" stroke-width="2"/>
+      <path d="M34 118q-6 56 0 112" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".5"/>
+      <path d="M52 40v14" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+    </symbol>
+    <symbol id="slice" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="46" fill="var(--f,#FF6B1A)" stroke="#1A1A14" stroke-width="4"/>
+      <circle cx="50" cy="50" r="37" fill="#FFF8E6" opacity=".9"/>
+      <g stroke="#1A1A14" stroke-width="3" stroke-linecap="round"><path d="M50 50V16M50 50l29-17M50 50l29 17M50 50V84M50 50L21 67M50 50L21 33"/></g>
+      <circle cx="50" cy="50" r="6" fill="#1A1A14"/>
+    </symbol>
+    <symbol id="leaf" viewBox="0 0 60 100"><path d="M30 96C4 70 2 34 30 4c28 30 26 66 0 92z" fill="#1FB36B" stroke="#1A1A14" stroke-width="4" stroke-linejoin="round"/><path d="M30 20v70" stroke="#1A1A14" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="drop" viewBox="0 0 40 56"><path d="M20 3C8 22 3 31 3 38a17 17 0 0034 0c0-7-5-16-17-35z" fill="var(--f,#FF6B1A)" stroke="#1A1A14" stroke-width="3.5" stroke-linejoin="round"/><path d="M12 38a8 8 0 006 8" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none" opacity=".6"/></symbol>
+  </defs>
+</svg>
+
+<!-- ===== Header ===== -->
+<header id="top">
+  <div class="wrap">
+    <a href="#accueil" class="logo" aria-label="VITA, accueil">V<svg viewBox="0 0 40 56" aria-hidden="true"><use href="#drop" style="--f:#FF6B1A"/></svg>TA</a>
+    <nav id="nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#accueil" class="on">Accueil</a></li>
+        <li><a href="#saveurs">Saveurs</a></li>
+        <li><a href="#bienfaits">Bienfaits</a></li>
+        <li><a href="#commander">Commander</a></li>
+      </ul>
+    </nav>
+    <div class="hr">
+      <a href="#commander" class="btn sm">Goûter</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu"><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ===== Hero ===== -->
+<section class="hero" id="accueil">
+  <div class="blob" style="width:60vw;height:60vw;background:#FFE55C;right:-20vw;top:-18vw"></div>
+  <div class="blob" style="width:34vw;height:34vw;background:var(--o);left:-12vw;bottom:-14vw;opacity:.9"></div>
+  <div class="wrap">
+    <div>
+      <h1>Ta dose de <em>soleil</em>, en bouteille.</h1>
+      <p>Des fruits pressés à froid, rien d’autre. Ouvre, savoure, repars en pleine forme.</p>
+      <div class="ctas">
+        <a href="#commander" class="btn">Goûter</a>
+        <a href="#saveurs" class="lk">Découvrir les saveurs</a>
+      </div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="blob" style="inset:8%;background:var(--cream);border-radius:48% 52% 45% 55%/52% 46% 54% 48%;position:absolute"></div>
+      <svg class="bottle-main" viewBox="0 0 120 310" style="--j:#FFD400"><use href="#bottle"/></svg>
+      <svg class="fr" data-s="40" style="left:-2%;top:12%;width:30%" viewBox="0 0 100 100"><use href="#slice"/></svg>
+      <svg class="fr" data-s="-30" style="right:2%;top:2%;width:20%" viewBox="0 0 100 100"><use href="#slice" style="--f:#FFD400"/></svg>
+      <svg class="fr" data-s="25" style="left:8%;bottom:4%;width:15%" viewBox="0 0 60 100"><use href="#leaf"/></svg>
+      <svg class="fr" data-s="-50" style="right:6%;top:42%;width:8%" viewBox="0 0 40 56"><use href="#drop"/></svg>
+      <svg class="fr" data-s="55" style="left:2%;top:50%;width:6%" viewBox="0 0 40 56"><use href="#drop" style="--f:#1FB36B"/></svg>
+      <svg class="badge" viewBox="0 0 120 120">
+        <circle cx="60" cy="60" r="58" fill="#1A1A14"/>
+        <path id="circ" d="M60 60m-40 0a40 40 0 1180 0a40 40 0 11-80 0" fill="none"/>
+        <text font-family="DM Sans,sans-serif" font-weight="700" font-size="13.5" fill="#FFD400" letter-spacing="1.6"><textPath href="#circ">100 % fruits • 0 sucre ajouté •</textPath></text>
+        <circle cx="60" cy="60" r="12" fill="#FF6B1A"/>
+      </svg>
+    </div>
+  </div>
+</section>
+<svg class="wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true" style="background:var(--paper);margin-top:-1px"><path d="M0 0h1440v30C1200 100 1000 0 720 40S250 100 0 30z" fill="#FFD400"/></svg>
+
+<!-- ===== Saveurs ===== -->
+<section id="saveurs">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Trois jus, zéro compromis.</h2>
+      <p>Chaque bouteille, c’est un petit coup de soleil. Choisis ton humeur du jour (ou prends les trois, on ne juge pas).</p>
+    </div>
+    <div class="cards">
+      <article class="card rv" style="background:var(--o)">
+        <div class="sticker" aria-hidden="true">Best<br>seller</div>
+        <div class="vis"><svg viewBox="0 0 120 310" style="--j:#FF6B1A" role="img" aria-label="Bouteille de jus Orange Passion"><use href="#bottle"/></svg></div>
+        <h3>Orange Passion</h3>
+        <p>Une orange pressée du matin, un zeste de passion qui fait pétiller les papilles. Le réveil le plus doux de la ville.</p>
+        <ul class="tags"><li>Acidulé</li><li>Solaire</li><li>Tonique</li></ul>
+        <div class="buy"><span class="price">3,90 €</span><a href="#commander" class="btn sm alt" data-pick="orange">Je veux celui-là</a></div>
+      </article>
+      <article class="card rv" style="background:var(--g)">
+        <div class="vis"><svg viewBox="0 0 120 310" style="--j:#1FB36B" role="img" aria-label="Bouteille de jus Pomme Cassis"><use href="#bottle"/></svg></div>
+        <h3>Pomme Cassis</h3>
+        <p>Pomme croquante, cassis qui a du caractère. Un duo frais et vif, façon verger après la pluie.</p>
+        <ul class="tags"><li>Croquant</li><li>Fruité</li><li>Frais</li></ul>
+        <div class="buy"><span class="price">3,90 €</span><a href="#commander" class="btn sm alt" data-pick="pomme">Je veux celui-là</a></div>
+      </article>
+      <article class="card rv" style="background:var(--y)">
+        <div class="vis"><svg viewBox="0 0 120 310" style="--j:#FFD400" role="img" aria-label="Bouteille de jus Mangue"><use href="#bottle"/></svg></div>
+        <h3>Mangue</h3>
+        <p>Mangue mûre à point, onctueuse et ultra gourmande. Comme des vacances, mais en 25 cl.</p>
+        <ul class="tags"><li>Onctueux</li><li>Tropical</li><li>Gourmand</li></ul>
+        <div class="buy"><span class="price">3,90 €</span><a href="#commander" class="btn sm alt" data-pick="mangue">Je veux celui-là</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Bienfaits ===== -->
+<svg class="wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true" style="background:var(--paper)"><path d="M0 100V40c240-60 480 40 720 0s480-60 720 10v50z" fill="#1FB36B"/></svg>
+<section id="bienfaits" style="margin-top:-1px">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Du bon, rien que du bon.</h2>
+      <p>Pas de recette secrète : des fruits mûrs, une presse, une bouteille. Le reste, on l’a laissé au vestiaire.</p>
+    </div>
+    <div class="bgrid">
+      <div class="ben rv"><svg viewBox="0 0 56 56" fill="none" stroke="#1A1A14" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="12" width="32" height="32" rx="9" fill="#FFD400"/><path d="M18 38L38 18"/><path d="M20 22h6M32 34h6"/></svg><h3>Sans sucres ajoutés</h3><p>Le sucre vient des fruits, point. Ton énergie est naturelle, ton café n’a rien à craindre.</p></div>
+      <div class="ben rv"><svg viewBox="0 0 56 56" fill="none" stroke="#1A1A14" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="28" cy="28" r="17" fill="#FF6B1A"/><path d="M28 17v22M17 28h22M20 20l16 16M36 20L20 36"/></svg><h3>Riche en vitamines</h3><p>De la vitamine C à revendre. De quoi attaquer le lundi avec le sourire.</p></div>
+      <div class="ben rv"><svg viewBox="0 0 56 56" fill="none" stroke="#1A1A14" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M28 8c-10 14-14 20-14 27a14 14 0 0028 0c0-7-4-13-14-27z" fill="#FFD400"/><path d="M20 38l16-14"/></svg><h3>Sans colorants ni conservateurs</h3><p>Nos couleurs viennent des fruits. Si c’est lumineux, c’est qu’ils l’étaient déjà.</p></div>
+      <div class="ben rv"><svg viewBox="0 0 56 56" fill="none" stroke="#1A1A14" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M28 48C10 34 8 18 28 6c20 12 18 28 0 42z" fill="#FFD400"/><path d="M28 14v32"/></svg><h3>Fruits sélectionnés avec soin</h3><p>Choisis un par un, cueillis à maturité, par des producteurs qu’on connaît par leur prénom.</p></div>
+      <div class="ben rv"><svg viewBox="0 0 56 56" fill="none" stroke="#1A1A14" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M28 6v44M12 14l32 28M12 42l32-28" /><circle cx="28" cy="28" r="7" fill="#FFD400"/></svg><h3>Pressé à froid</h3><p>Une presse douce, sans chauffer. Les saveurs et les vitamines restent dans la bouteille.</p></div>
+      <div class="ben rv"><svg viewBox="0 0 56 56" fill="none" stroke="#1A1A14" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12l8-4 8 8M36 44l-8 4-8-8M10 30l-2-9 9-2M46 26l2 9-9 2" /><circle cx="28" cy="28" r="8" fill="#FF6B1A"/></svg><h3>Bouteille 100 % recyclable</h3><p>Verre propre, étiquette simple. Tu bois, tu tries, la boucle est bouclée.</p></div>
+    </div>
+    <div class="stats rv" role="list">
+      <div class="stat" role="listitem"><b><span data-count="100">0</span> %</b>jus de fruits</div>
+      <div class="stat" role="listitem"><b><span data-count="0">0</span> g</b>de sucre ajouté</div>
+      <div class="stat" role="listitem"><b><span data-count="5">0</span></b>fruits par bouteille</div>
+    </div>
+  </div>
+</section>
+<svg class="wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true" style="background:#1FB36B;margin-top:-1px"><path d="M0 0h1440v50c-240 60-480-40-720 0S240 80 0 30z" fill="#FF6B1A"/></svg>
+
+<!-- ===== Commande ===== -->
+<section id="commander">
+  <div class="wrap">
+    <div class="rv">
+      <h2>Réserve ta dose de soleil.</h2>
+      <p>Dis-nous combien de bouteilles te font envie. On te confirme ça vite, promis.</p>
+      <div class="deco" aria-hidden="true">
+        <svg viewBox="0 0 100 100"><use href="#slice" style="--f:#FFD400"/></svg>
+        <svg viewBox="0 0 60 100"><use href="#leaf"/></svg>
+        <svg viewBox="0 0 100 100"><use href="#slice"/></svg>
+      </div>
+    </div>
+    <div class="fcard rv">
+      <form id="form" novalidate>
+        <div class="row2">
+          <div class="fld"><label for="nom">Nom</label><input id="nom" name="nom" autocomplete="family-name" required aria-describedby="e-nom"><span class="err" id="e-nom" aria-live="polite"></span></div>
+          <div class="fld"><label for="prenom">Prénom</label><input id="prenom" name="prenom" autocomplete="given-name" required aria-describedby="e-prenom"><span class="err" id="e-prenom" aria-live="polite"></span></div>
+        </div>
+        <div class="fld"><label for="mail">Adresse e-mail</label><input id="mail" name="mail" type="email" autocomplete="email" required aria-describedby="e-mail"><span class="err" id="e-mail" aria-live="polite"></span></div>
+        <div class="fld"><label for="tel">Numéro de téléphone</label><input id="tel" name="tel" type="tel" autocomplete="tel" required aria-describedby="e-tel"><span class="err" id="e-tel" aria-live="polite"></span></div>
+        <fieldset>
+          <legend>Tes bouteilles (3,90 € l’unité)</legend>
+          <div class="q" data-k="orange"><svg viewBox="0 0 120 310" style="--j:#FF6B1A" aria-hidden="true"><use href="#bottle"/></svg><span id="l-orange">Orange Passion</span><div class="step"><button type="button" data-d="-1" aria-label="Retirer une Orange Passion">−</button><output data-v="0" aria-labelledby="l-orange">0</output><button type="button" data-d="1" aria-label="Ajouter une Orange Passion">+</button></div></div>
+          <div class="q" data-k="pomme"><svg viewBox="0 0 120 310" style="--j:#1FB36B" aria-hidden="true"><use href="#bottle"/></svg><span id="l-pomme">Pomme Cassis</span><div class="step"><button type="button" data-d="-1" aria-label="Retirer une Pomme Cassis">−</button><output data-v="0" aria-labelledby="l-pomme">0</output><button type="button" data-d="1" aria-label="Ajouter une Pomme Cassis">+</button></div></div>
+          <div class="q" data-k="mangue"><svg viewBox="0 0 120 310" style="--j:#FFD400" aria-hidden="true"><use href="#bottle"/></svg><span id="l-mangue">Mangue</span><div class="step"><button type="button" data-d="-1" aria-label="Retirer une Mangue">−</button><output data-v="0" aria-labelledby="l-mangue">0</output><button type="button" data-d="1" aria-label="Ajouter une Mangue">+</button></div></div>
+          <span class="err" id="e-qty" aria-live="polite"></span>
+        </fieldset>
+        <div class="sum" aria-live="polite"><span><span id="tot">0</span> bouteille(s)</span><b id="amt">0,00 €</b></div>
+        <button class="btn" type="submit">Réserver ma commande</button>
+        <p class="note">Site fictif de démonstration : aucune commande n’est réellement envoyée.</p>
+      </form>
+      <div class="thanks" id="ok" hidden aria-live="polite" tabindex="-1">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#slice" style="--f:#FFD400"/></svg>
+        <h3 id="okt"></h3>
+        <p>On prépare tes bouteilles. Un e-mail de confirmation (imaginaire) arrive.</p>
+        <button class="btn sm" id="again" type="button" style="margin-top:20px;width:auto">Faire une autre réservation</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="wrap">
+    <p class="tag">Pressez le jour. <span>Savourez l’énergie.</span></p>
+    <a href="#accueil" class="logo" aria-label="VITA, retour en haut">V<svg viewBox="0 0 40 56" aria-hidden="true"><use href="#drop" style="--f:#FF6B1A"/></svg>TA</a>
+    <ul>
+      <li><a href="#accueil">Accueil</a></li><li><a href="#saveurs">Saveurs</a></li><li><a href="#bienfaits">Bienfaits</a></li><li><a href="#commander">Commander</a></li>
+    </ul>
+    <small>Site fictif de démonstration · © 2026 VITA</small>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
