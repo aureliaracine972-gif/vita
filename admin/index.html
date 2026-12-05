@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>VITA – Administration</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<main class="adm">
+
+  <!-- Écran de connexion -->
+  <section id="login" class="box" hidden>
+    <h1>Espace admin</h1>
+    <form id="login-form" novalidate>
+      <div class="fld"><label for="email">Adresse e-mail</label><input id="email" type="email" autocomplete="username" required></div>
+      <div class="fld"><label for="pwd">Mot de passe</label><input id="pwd" type="password" autocomplete="current-password" required></div>
+      <span class="err" id="login-err" aria-live="polite"></span>
+      <button class="btn" type="submit">Se connecter</button>
+    </form>
+  </section>
+
+  <!-- Liste des demandes -->
+  <section id="panel" class="panel" hidden>
+    <div class="bar">
+      <h1>Demandes <span id="count"></span></h1>
+      <div>
+        <button class="btn sm alt" id="refresh" type="button">Actualiser</button>
+        <button class="btn sm" id="logout" type="button">Se déconnecter</button>
+      </div>
+    </div>
+    <p class="err" id="list-err" aria-live="polite"></p>
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr><th>Date</th><th>Nom</th><th>Prénom</th><th>E-mail</th><th>Téléphone</th><th>Orange</th><th>Pomme</th><th>Mangue</th><th>Total</th></tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <p id="empty" hidden>Aucune demande pour le moment.</p>
+  </section>
+
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="../js/config.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
